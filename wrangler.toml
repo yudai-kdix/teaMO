@@ -1,0 +1,13 @@
+name = "tealog-api"
+main = "src/api/app.ts"
+compatibility_date = "2025-09-06"
+
+[[d1_databases]]
+binding = "DB"                 # accessible as env.DB in Workers
+database_name = "tealog"
+# Set after running `wrangler d1 create tealog`
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[observability]
+enabled = true
+
